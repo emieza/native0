@@ -1,10 +1,14 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 
+import BookList from './components/BookList'
+
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+      <h2>El meu primer React Native</h2>
+      <Text>Comencem!</Text>
+      <BookList />
       <StatusBar style="auto" />
     </View>
   );
